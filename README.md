@@ -46,10 +46,70 @@
 
 ## 📄 My PDF Files
 
-<p align="center">
-  <a href="https://github.com/YOUR-USERNAME/YOUR-USERNAME/tree/main/pdfs">
-    <img src="https://img.shields.io/badge/📄_Open_My_PDF_Files-Click_Here-c0001a?style=for-the-badge&labelColor=000000" alt="Open My PDF Files">
-  </a>
-</p>
+<!-- MIDTERM TASKS -->
+<section id="midterm">
+
+    <h2>Midterm Laboratory Tasks</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Laboratory Task 1</h3>
+            <p>Gopez Khean Aislie S_ TERM 2 Prog Lab Task 1.pdf</p>
+            <a href="Gopez%20Khean%20Aislie%20S_%20TERM%202%20Prog%20Lab%20Task%201.pdf" target="_blank">View PDF</a>
+        </div>
+
+        <div class="card">
+            <h3>Laboratory Task 2</h3>
+            <p>lab task2 midterms term 2 prog.pdf</p>
+            <a href="lab%20task2%20midterms%20term%202%20prog.pdf" target="_blank">View PDF</a>
+        </div>
+
+        <div class="card">
+            <h3>Laboratory Task 3</h3>
+            <p>LabTask 3 (1).pdf</p>
+            <a href="LabTask 3 (1).pdf" target="_blank">View PDF</a>
+        </div>
+
+    </div>
+
+</section>
+
+    
+
+    <!-- FINAL TASKS -->
+    <section id="final">
+
+        <h2>Final Laboratory Tasks</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Final Task 1</h3>
+                <p>dito ilalagay ang link pero di ko pa nilagay dahil wala. ray mo </p>
+            </div>
+
+            <div class="card">
+                <h3>Final Task 2</h3>
+                <p>dito ilalagay ang link pero di ko pa nilagay dahil wala. ray mo</p>
+            </div>
+
+            <div class="card">
+                <h3>Final Task 3</h3>
+                <p>dito ilalagay ang link pero di ko pa nilagay dahil wala. ray mo</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Gopez, Khean Aislie S. | Domain Expansion</p>
+    </footer>
+
+</body>
+</html>
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c0001a,100:000000&height=120&section=footer" width="100%" alt="footer"/>
