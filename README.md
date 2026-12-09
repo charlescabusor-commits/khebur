@@ -5,8 +5,8 @@
 
 <p align="center">
   <img src=<p align="center">
-  <img src="photo.png" width="200" alt="Charles Joseph Cabusor">
-</p> width="200" alt="My Photo">
+  <p align="center">
+  <img src="PASTE-THE-LINK-HERE" width="200" alt="My Photo">
 </p>
 <p align="center">
   <a href="https://git.io/typing-svg">
