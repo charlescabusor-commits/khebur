@@ -1,262 +1,56 @@
-<style>
-    * {
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
-        scroll-behavior: smooth;
-    }
+<!-- BANNER: To use your own Tokyo Ghoul image, delete the capsule-render line below
+     and use this instead (upload your picture as banner.jpg):
+<img src="banner.jpg" width="100%" alt="banner"/> -->
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:5a0010,100:c0001a&height=260&section=header&text=Charles%20Joseph%20Cabusor&fontSize=40&fontColor=ffffff&fontAlignY=40&desc=%E3%80%8C%20I%20am%20a%20one-eyed%20coder%20%E3%80%8D&descSize=18&descAlignY=62&animation=twinkling" width="100%" alt="header"/>
 
-    body {
-        background: #090510;
-        color: white;
-        font-family: Arial, sans-serif;
-        overflow-x: hidden;
-    }
+<p align="center">
+  <img src="photo.jpg" width="180" height="180" alt="My Photo">
+</p>
 
-    /* NAVIGATION */
-    nav {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        gap: 35px;
-        padding: 22px 5%;
-        background: #110a1c;
-        position: sticky;
-        top: 0;
-        z-index: 100;
-        flex-wrap: wrap;
-    }
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=C0001A&center=true&vCenter=true&width=500&lines=I+was+a+normal+student...;Now+I'm+learning+to+code.;Every+bug+makes+me+stronger." alt="Typing animation">
+  </a>
+</p>
 
-    nav a {
-        color: white;
-        text-decoration: none;
-        font-size: 17px;
-        transition: 0.3s;
-    }
+<p align="center">
+  <img src="https://img.shields.io/badge/👁️_ONE--EYED_CODER-c0001a?style=for-the-badge&labelColor=000000" alt="One-Eyed Coder">
+</p>
 
-    nav a:hover {
-        color: #bd83ff;
-        text-shadow: 0 0 10px #a855f7;
-    }
+---
 
-    /* HOME SECTION */
-    .home {
-        min-height: 750px;
-        padding: 80px 6%;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 50px;
-        width: 100%;
-    }
+## 🩸 About Me
 
-    .hero {
-        flex: 1;
-        max-width: 55%;
-    }
+- 🎓 I'm a student learning programming and technology.
+- 💻 I'm currently learning **Java**.
+- 🌑 I'm getting stronger with every project I build.
+- 📫 Reach me here: **your-email@example.com**
 
-    .hero h1 {
-        font-size: clamp(40px, 5vw, 65px);
-        color: #bd83ff;
-        text-shadow: 0 0 20px #a855f7;
-        margin-bottom: 20px;
-    }
+---
 
-    .hero h2 {
-        font-size: 27px;
-        margin-bottom: 18px;
-    }
+## ☕ My Learning Journey
 
-    .hero p {
-        font-size: 18px;
-        line-height: 1.7;
-        color: #d8c9e8;
-    }
+| Stage | What I Learned | Status |
+|-------|----------------|--------|
+| Week 2 | Java Arrays (1D and 2D, loops) | ✅ Done |
+| Week 3 | Java Methods and Recursion | ✅ Done |
+| Week 4 | Java Exceptions (try, catch, finally) | ✅ Done |
+| Next | Add your next topic here | 🔴 In progress |
 
-    /* PROFILE PHOTO */
-    .profile {
-        width: 42%;
-        max-width: 520px;
-        flex-shrink: 0;
-        text-align: center;
-    }
+### 🔴 My Kagune (Skills)
 
-    .profile img {
-        display: block;
-        width: 100%;
-        height: 570px;
-        object-fit: cover;
-        background: #171024;
-        border: 4px solid #bd83ff;
-        border-radius: 18px;
-        box-shadow: 0 0 30px #a855f7;
-    }
+![Java](https://img.shields.io/badge/Java-c0001a?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=000000)
+![Git](https://img.shields.io/badge/Git-c0001a?style=for-the-badge&logo=git&logoColor=white&labelColor=000000)
+![GitHub](https://img.shields.io/badge/GitHub-c0001a?style=for-the-badge&logo=github&logoColor=white&labelColor=000000)
 
-    .profile p {
-        color: white;
-        font-size: 21px;
-        font-weight: bold;
-        margin-top: 18px;
-    }
+---
 
-    /* GENERAL SECTIONS */
-    section {
-        width: 100%;
-        padding: 90px 8%;
-        text-align: center;
-        scroll-margin-top: 80px;
-    }
+## 📄 My PDF Files
 
-    section h2 {
-        font-size: 36px;
-        color: #bd83ff;
-        margin-bottom: 25px;
-        text-shadow: 0 0 15px #a855f7;
-    }
+<p align="center">
+  <a href="https://github.com/YOUR-USERNAME/YOUR-USERNAME/tree/main/pdfs">
+    <img src="https://img.shields.io/badge/📄_Open_My_PDF_Files-Click_Here-c0001a?style=for-the-badge&labelColor=000000" alt="Open My PDF Files">
+  </a>
+</p>
 
-    section p {
-        font-size: 18px;
-        line-height: 1.7;
-        color: #d8c9e8;
-    }
-
-    /* TASK CARDS */
-    .cards {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        align-items: stretch;
-        gap: 30px;
-        width: 100%;
-        margin: 40px auto 0;
-    }
-
-    .card {
-        flex: 1 1 280px;
-        max-width: 350px;
-        min-height: 190px;
-        padding: 30px;
-        background: #171024;
-        border: 2px solid #8b4bd1;
-        border-radius: 15px;
-        box-shadow: 0 0 15px #5b238c;
-        transition: 0.3s;
-    }
-
-    .card:hover {
-        transform: translateY(-8px);
-        box-shadow: 0 0 25px #a855f7;
-    }
-
-    .card h3 {
-        color: #d6aaff;
-        margin-bottom: 18px;
-        font-size: 21px;
-    }
-
-    .card p {
-        font-size: 15px;
-    }
-
-    /* FOOTER */
-    footer {
-        width: 100%;
-        text-align: center;
-        padding: 30px;
-        background: #110a1c;
-        color: #a98bc5;
-    }
-
-    /* TABLET AND MOBILE */
-    @media (max-width: 900px) {
-
-        nav {
-            gap: 20px;
-            padding: 18px 10px;
-        }
-
-        nav a {
-            font-size: 15px;
-        }
-
-        .home {
-            min-height: auto;
-            padding: 60px 7%;
-            flex-direction: column;
-            justify-content: center;
-            gap: 40px;
-        }
-
-        .hero {
-            max-width: 100%;
-            width: 100%;
-            text-align: center;
-        }
-
-        .hero h1 {
-            font-size: 42px;
-        }
-
-        .profile {
-            width: 100%;
-            max-width: 480px;
-        }
-
-        .profile img {
-            height: 480px;
-        }
-
-        section {
-            padding: 65px 6%;
-        }
-
-        .cards {
-            gap: 20px;
-        }
-
-        .card {
-            flex: 1 1 280px;
-        }
-    }
-
-    /* SMALL MOBILE */
-    @media (max-width: 480px) {
-
-        nav {
-            gap: 14px;
-        }
-
-        nav a {
-            font-size: 13px;
-        }
-
-        .hero h1 {
-            font-size: 34px;
-        }
-
-        .hero h2 {
-            font-size: 22px;
-        }
-
-        .hero p {
-            font-size: 16px;
-        }
-
-        .profile img {
-            height: 400px;
-        }
-
-        section h2 {
-            font-size: 29px;
-        }
-
-        section p {
-            font-size: 16px;
-        }
-
-        .card {
-            flex: 1 1 100%;
-        }
-    }
-
-</style>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c0001a,100:000000&height=120&section=footer" width="100%" alt="footer"/>
