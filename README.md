@@ -4,9 +4,8 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:5a0010,100:c0001a&height=260&section=header&text=Charles%20Joseph%20Cabusor&fontSize=40&fontColor=ffffff&fontAlignY=40&desc=%E3%80%8C%20I%20am%20a%20one-eyed%20coder%20%E3%80%8D&descSize=18&descAlignY=62&animation=twinkling" width="100%" alt="header"/>
 
 <p align="center">
-  <img src="photo.jpg" width="180" height="180" alt="My Photo">
+  <img src="photo.png" width="200" alt="Charles Joseph Cabusor">
 </p>
-
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=C0001A&center=true&vCenter=true&width=500&lines=I+was+a+normal+student...;Now+I'm+learning+to+code.;Every+bug+makes+me+stronger." alt="Typing animation">
