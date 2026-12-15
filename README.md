@@ -421,6 +421,74 @@ footer {
 
 </section>
 
+
+<!-- FILE UPLOAD SECTION -->
+
+<section id="files" class="tasks">
+
+    <h2>MY FILES</h2>
+
+    <p>Upload and showcase your documents and activities.</p>
+
+    <div class="task-container">
+
+        <div class="task" style="width: 100%; max-width: 500px;">
+
+            <h3>UPLOAD YOUR FILE</h3>
+
+            <input
+                type="file"
+                id="myFile"
+                style="display: none;"
+                onchange="showFileName()"
+            >
+
+            <label for="myFile" class="upload-box">
+                + SELECT YOUR FILE
+            </label>
+
+            <p id="fileName" style="margin-top: 20px;">
+                No file selected
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<style>
+
+.upload-box {
+    display: block;
+    padding: 35px 15px;
+    margin-top: 20px;
+    border: 2px dashed #b00000;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-box:hover {
+    background: #650000;
+    box-shadow: 0 0 20px red;
+}
+
+</style>
+
+<script>
+
+function showFileName() {
+    let file = document.getElementById("myFile").files[0];
+
+    if (file) {
+        document.getElementById("fileName").innerHTML =
+            "Selected File: " + file.name;
+    }
+}
+
+</script>
+
 <!-- FOOTER -->
 
 <footer>
