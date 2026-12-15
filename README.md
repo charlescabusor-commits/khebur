@@ -23,8 +23,6 @@ body {
     overflow-x: hidden;
 }
 
-/* BACKGROUND */
-
 body::before {
     content: "";
     position: fixed;
@@ -95,6 +93,7 @@ nav a:hover {
 .home-text p {
     color: #aaa;
     line-height: 1.8;
+    margin-bottom: 10px;
 }
 
 .home-text button {
@@ -112,26 +111,55 @@ nav a:hover {
     transform: scale(1.08);
 }
 
-/* PROFILE IMAGE */
+/* PROFILE IMAGE FIX */
 
 .profile {
-    width: 320px;
-    height: 400px;
+    width: 350px;
+    height: 430px;
+    min-width: 350px;
     border: 3px solid #a00000;
     box-shadow: 0 0 25px #650000;
     overflow: hidden;
     transition: 0.4s;
+    background: #151515;
+    position: relative;
+    flex-shrink: 0;
 }
 
 .profile:hover {
-    transform: scale(1.05);
+    transform: scale(1.04);
     box-shadow: 0 0 40px red;
 }
 
 .profile img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
+    position: absolute;
+    inset: 0;
+}
+
+.image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #b00000;
+    text-align: center;
+    gap: 15px;
+    padding: 20px;
+}
+
+.image-placeholder h3 {
+    font-size: 25px;
+}
+
+.image-placeholder p {
+    color: #888;
+    font-size: 13px;
 }
 
 /* SECTIONS */
@@ -181,7 +209,7 @@ section p {
     transform: translateY(-10px);
 }
 
-/* LAB TASKS */
+/* TASKS */
 
 .tasks {
     background: #101010;
@@ -226,6 +254,23 @@ section p {
     background: red;
 }
 
+/* FILE UPLOAD */
+
+.upload-box {
+    display: block;
+    padding: 35px 15px;
+    margin-top: 20px;
+    border: 2px dashed #b00000;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-box:hover {
+    background: #650000;
+    box-shadow: 0 0 20px red;
+}
+
 /* FOOTER */
 
 footer {
@@ -250,6 +295,8 @@ footer {
     }
 }
 
+/* MOBILE */
+
 @media (max-width: 768px) {
 
     nav {
@@ -264,6 +311,7 @@ footer {
     .home {
         flex-direction: column;
         text-align: center;
+        padding: 50px 20px;
     }
 
     .home-text h1 {
@@ -271,8 +319,9 @@ footer {
     }
 
     .profile {
-        width: 260px;
-        height: 330px;
+        width: 280px;
+        min-width: 280px;
+        height: 350px;
     }
 
 }
@@ -292,6 +341,7 @@ footer {
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#midterm">Tasks</a>
+        <a href="#files">Files</a>
     </div>
 </nav>
 
@@ -318,10 +368,21 @@ footer {
 
     </div>
 
-    <!-- PUT YOUR IMAGE HERE -->
+    <!-- PROFILE IMAGE -->
 
     <div class="profile">
-        <img src="profile.jpg" alt="My Profile Picture">
+
+        <img
+            src="./profile.jpg"
+            alt="My Profile Picture"
+            onerror="this.style.display='none'; document.getElementById('placeholder').style.display='flex';"
+        >
+
+        <div class="image-placeholder" id="placeholder" style="display:none;">
+            <h3>PROFILE IMAGE</h3>
+            <p>Upload your picture as profile.jpg</p>
+        </div>
+
     </div>
 
 </div>
@@ -421,7 +482,6 @@ footer {
 
 </section>
 
-
 <!-- FILE UPLOAD SECTION -->
 
 <section id="files" class="tasks">
@@ -457,34 +517,19 @@ footer {
 
 </section>
 
-<style>
-
-.upload-box {
-    display: block;
-    padding: 35px 15px;
-    margin-top: 20px;
-    border: 2px dashed #b00000;
-    color: white;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.upload-box:hover {
-    background: #650000;
-    box-shadow: 0 0 20px red;
-}
-
-</style>
+<!-- JAVASCRIPT -->
 
 <script>
 
 function showFileName() {
+
     let file = document.getElementById("myFile").files[0];
 
     if (file) {
-        document.getElementById("fileName").innerHTML =
+        document.getElementById("fileName").textContent =
             "Selected File: " + file.name;
     }
+
 }
 
 </script>
