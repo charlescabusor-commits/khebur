@@ -1,80 +1,431 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:5a0010,100:c0001a&height=260&section=header&text=Charles%20Joseph%20Cabusor&fontSize=40&fontColor=ffffff&fontAlignY=40&desc=%E3%80%8C%20I%20am%20a%20one-eyed%20coder%20%E3%80%8D&descSize=18&descAlignY=62&animation=twinkling" width="100%" alt="header">
 
-<p align="center">
-  <img src="photo.png" width="200" alt="Charles Joseph Cabusor">
-</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=C0001A&center=true&vCenter=true&width=500&lines=I+was+a+normal+student...;Now+I'm+learning+to+code.;Every+bug+makes+me+stronger." alt="Typing animation">
-</p>
+<title>Tokyo Ghoul | My Portfolio</title>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/👁️_ONE--EYED_CODER-c0001a?style=for-the-badge&labelColor=000000" alt="One-Eyed Coder">
-</p>
+<style>
 
-<hr>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
 
-<h2>🩸 About Me</h2>
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
 
-<ul>
-  <li>🎓 I'm a student learning programming and technology.</li>
-  <li>💻 I'm currently learning <b>Java</b>.</li>
-  <li>🌑 I'm getting stronger with every project I build.</li>
-  <li>📫 Reach me here: <b>your-email@example.com</b></li>
-</ul>
+/* BACKGROUND */
 
-<hr>
+body::before {
+    content: "";
+    position: fixed;
+    width: 500px;
+    height: 500px;
+    background: #8b0000;
+    filter: blur(180px);
+    opacity: 0.2;
+    top: 10%;
+    left: -150px;
+    z-index: -1;
+}
 
-<h2>☕ My Learning Journey</h2>
+/* NAVIGATION */
 
-<table>
-  <tr>
-    <th>Stage</th>
-    <th>What I Learned</th>
-    <th>Status</th>
-  </tr>
-  <tr>
-    <td>Week 2</td>
-    <td>Java Arrays (1D and 2D, loops)</td>
-    <td>✅ Done</td>
-  </tr>
-  <tr>
-    <td>Week 3</td>
-    <td>Java Methods and Recursion</td>
-    <td>✅ Done</td>
-  </tr>
-  <tr>
-    <td>Week 4</td>
-    <td>Java Exceptions (try, catch, finally)</td>
-    <td>✅ Done</td>
-  </tr>
-  <tr>
-    <td>Next</td>
-    <td>Add your next topic here</td>
-    <td>🔴 In progress</td>
-  </tr>
-</table>
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #050505;
+    border-bottom: 1px solid #650000;
+}
 
-<h3>🔴 My Kagune (Skills)</h3>
+.logo {
+    color: #c90000;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
 
-<p>
-  <img src="https://img.shields.io/badge/Java-c0001a?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=000000" alt="Java">
-  <img src="https://img.shields.io/badge/Git-c0001a?style=for-the-badge&logo=git&logoColor=white&labelColor=000000" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-c0001a?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="GitHub">
-</p>
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    transition: 0.3s;
+}
 
-<hr>
+nav a:hover {
+    color: red;
+}
 
-<h2>📄 My PDF Files</h2>
+/* HOME */
 
-<p align="center">
-  <a href="https://github.com/YOUR-USERNAME/YOUR-USERNAME/tree/main/pdfs">
-    <img src="https://img.shields.io/badge/📄_Open_My_PDF_Files-Click_Here-c0001a?style=for-the-badge&labelColor=000000" alt="Open My PDF Files">
-  </a>
-</p>
+.home {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    gap: 40px;
+}
 
-<p align="center">
-  <sub>Reviewers, notes, and school files.</sub>
-</p>
+.home-text {
+    max-width: 600px;
+    animation: appear 1.5s ease;
+}
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c0001a,100:000000&height=120&section=footer" width="100%" alt="footer">
+.home-text h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.home-text h1 span {
+    color: #d00000;
+}
+
+.home-text p {
+    color: #aaa;
+    line-height: 1.8;
+}
+
+.home-text button {
+    margin-top: 25px;
+    padding: 13px 30px;
+    background: #a00000;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.home-text button:hover {
+    background: red;
+    transform: scale(1.08);
+}
+
+/* PROFILE IMAGE */
+
+.profile {
+    width: 320px;
+    height: 400px;
+    border: 3px solid #a00000;
+    box-shadow: 0 0 25px #650000;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.profile:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 40px red;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 35px;
+    margin-bottom: 30px;
+    color: #d00000;
+    letter-spacing: 3px;
+}
+
+section p {
+    color: #aaa;
+    line-height: 1.8;
+}
+
+/* ABOUT */
+
+.about {
+    background: #101010;
+}
+
+/* SKILLS */
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill {
+    background: #171717;
+    border: 1px solid #700000;
+    padding: 25px;
+    width: 200px;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #650000;
+    transform: translateY(-10px);
+}
+
+/* LAB TASKS */
+
+.tasks {
+    background: #101010;
+}
+
+.task-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.task {
+    background: #181818;
+    border: 1px solid #800000;
+    padding: 30px;
+    width: 260px;
+    transition: 0.3s;
+}
+
+.task:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #700000;
+}
+
+.task h3 {
+    color: #e00000;
+    margin-bottom: 15px;
+}
+
+.task a {
+    display: inline-block;
+    margin-top: 15px;
+    color: white;
+    background: #900000;
+    padding: 10px 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.task a:hover {
+    background: red;
+}
+
+/* FOOTER */
+
+footer {
+    background: #050505;
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    border-top: 1px solid #650000;
+}
+
+/* ANIMATION */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home-text h1 {
+        font-size: 38px;
+    }
+
+    .profile {
+        width: 260px;
+        height: 330px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <div class="logo">東京喰種</div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#midterm">Tasks</a>
+    </div>
+</nav>
+
+<!-- HOME -->
+
+<div class="home" id="home">
+
+    <div class="home-text">
+
+        <h1>WELCOME TO MY <span>WORLD</span></h1>
+
+        <p>
+            "The world is not wrong. What is wrong is the world as we see it."
+        </p>
+
+        <p>
+            Welcome to my personal portfolio.
+            Explore my journey, skills, and laboratory activities.
+        </p>
+
+        <button onclick="location.href='#about'">
+            EXPLORE
+        </button>
+
+    </div>
+
+    <!-- PUT YOUR IMAGE HERE -->
+
+    <div class="profile">
+        <img src="profile.jpg" alt="My Profile Picture">
+    </div>
+
+</div>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+    <h2>ABOUT ME</h2>
+
+    <p>
+        Hello! I am a student passionate about learning,
+        technology, and creativity. This portfolio
+        showcases my activities, experiences, and
+        achievements throughout my academic journey.
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+    <h2>MY SKILLS</h2>
+
+    <div class="skills-container">
+
+        <div class="skill">
+            <h3>HTML</h3>
+            <p>Web Development</p>
+        </div>
+
+        <div class="skill">
+            <h3>CSS</h3>
+            <p>Web Design</p>
+        </div>
+
+        <div class="skill">
+            <h3>Creativity</h3>
+            <p>Creative Thinking</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- MIDTERM TASKS -->
+
+<section class="tasks" id="midterm">
+
+    <h2>MIDTERM LABORATORY TASKS</h2>
+
+    <div class="task-container">
+
+        <div class="task">
+            <h3>Laboratory Task 1</h3>
+            <p>My first laboratory activity.</p>
+            <a href="#">View Task</a>
+        </div>
+
+        <div class="task">
+            <h3>Laboratory Task 2</h3>
+            <p>My second laboratory activity.</p>
+            <a href="#">View Task</a>
+        </div>
+
+        <div class="task">
+            <h3>Laboratory Task 3</h3>
+            <p>My third laboratory activity.</p>
+            <a href="#">View Task</a>
+        </div>
+
+        <div class="task">
+            <h3>Laboratory Task 4</h3>
+            <p>My fourth laboratory activity.</p>
+            <a href="#">View Task</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FINAL TASKS -->
+
+<section id="final">
+
+    <h2>FINAL LABORATORY TASKS</h2>
+
+    <div class="task-container">
+
+        <div class="task">
+            <h3>Coming Soon</h3>
+            <p>More activities will appear here.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>© 2026 My Portfolio | Tokyo Ghoul Theme</p>
+</footer>
+
+</body>
+</html>
